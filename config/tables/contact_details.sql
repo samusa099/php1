@@ -47,7 +47,7 @@ CREATE TABLE `contact_details` (
 --
 
 INSERT INTO `contact_details` (`id`, `email`, `mobile`, `address`, `google_map`, `facebook`, `google_plus`, `twitter`, `linkedin`, `youtube`, `instagram`) VALUES
-(1, 'youremailaddress@gmail.com', '1234567890', 'Noida, Uttar Pradesh, India', 'Enter You Google Map Code', '', '', '', '', '', '');
+(1, 'contact@example.com', '0000000000', 'Demo City', 'Enter You Google Map Code', '', '', '', '', '', '');
 
 --
 -- Indexes for dumped tables
