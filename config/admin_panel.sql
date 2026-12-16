@@ -43,10 +43,10 @@ CREATE TABLE `admin_profile` (
 -- Dumping data for table `admin_profile`
 --
 
+-- Demo admin for local setup only. Log in with admin@example.com and the
+-- password change-me-after-import, then change it straight away.
 INSERT INTO `admin_profile` (`id`, `full_name`, `email`, `mobile`, `address`, `password`, `status`, `created_at`) VALUES
-(10, 'Super Admin', 'superadmin@gmail.com', '1234567890', 'Noida', '0192023a7bbd73250516f069df18b500', 1, '2020-06-17 18:38:43.432266'),
-(11, 'Test admin', 'testadmin@gmail.com', '1234567890', 'New Delhi', '0192023a7bbd73250516f069df18b500', 1, '2020-06-17 18:39:14.874271'),
-(12, 'temp admin', 'tempadmin@gmail.com', '12', 'Noida', '0192023a7bbd73250516f069df18b500', 1, '2020-06-17 18:39:52.830541');
+(10, 'Demo Admin', 'admin@example.com', '0000000000', 'Demo City', '1e420378dd36afcc5ff4eb5efb859081', 1, '2020-06-17 18:38:43.432266');
 
 -- --------------------------------------------------------
 
@@ -142,7 +142,7 @@ CREATE TABLE `contact_details` (
 --
 
 INSERT INTO `contact_details` (`id`, `email`, `mobile`, `address`, `google_map`, `facebook`, `google_plus`, `twitter`, `linkedin`, `youtube`, `instagram`) VALUES
-(1, 'youremailaddress@gmail.com', '1234567890', 'Noida, Uttar Pradesh, India', 'Enter You Google Map Code', '', '', '', '', '', '');
+(1, 'contact@example.com', '0000000000', 'Demo City', 'Enter You Google Map Code', '', '', '', '', '', '');
 
 -- --------------------------------------------------------
 
@@ -179,7 +179,7 @@ CREATE TABLE `contact_form_email` (
 --
 
 INSERT INTO `contact_form_email` (`id`, `email`) VALUES
-(1, 'youremail@gmail.com');
+(1, 'contact@example.com');
 
 -- --------------------------------------------------------
 
